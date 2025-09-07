@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Tamer Omki 👋
 
-<!--
-**tameromki/tameromki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a dynamic **Market Research Analyst** and **Business Intelligence** professional, passionate about transforming raw data into strategic insights. With a proven track record in conducting thorough market analyses, uncovering trends, and providing valuable business intelligence, I thrive on helping organizations make informed, data-driven decisions.
+
+- 💡 Adept at leveraging advanced analytics to drive organizational success
+- 📊 Expert in Excel and Power BI for data analysis, visualization, and reporting
+- 🔎 Experienced in uncovering market trends and delivering actionable insights
+
+## 🛠️ Skills
+
+- **Market Research & Analysis**
+- **Business Intelligence**
+- **Advanced Excel**
+- **Power BI**
+- Data Visualization & Reporting
+- Strategic Data Interpretation
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/tameromki/)
+
+---
+
+Thanks for stopping by my profile! Let’s connect and turn data into powerful business strategies.
